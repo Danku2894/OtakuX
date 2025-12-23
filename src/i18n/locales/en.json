@@ -1,0 +1,22 @@
+{
+  "welcome": "Welcome to OtakuX",
+  "home": "Home",
+  "search": "Search",
+  "mylist": "My List",
+  "profile": "Profile",
+  "settings": "Settings",
+  "darkMode": "Dark Mode",
+  "language": "Language",
+  "signOut": "Sign Out",
+  "trending": "Trending Now",
+  "newReleases": "New Releases",
+  "action": "Action Anime",
+  "romance": "Romance",
+  "changeLanguage": "Change Language",
+  "simulcast": "Simulcast Season",
+  "upcoming": "Upcoming Hype",
+  "topRated": "Top Rated",
+  "myListButton": "My List",
+  "playButton": "Play",
+  "infoButton": "Info"
+}

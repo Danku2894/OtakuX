@@ -1,0 +1,22 @@
+{
+  "welcome": "OtakuXへようこそ",
+  "home": "ホーム",
+  "search": "検索",
+  "mylist": "マイリスト",
+  "profile": "プロフィール",
+  "settings": "設定",
+  "darkMode": "ダークモード",
+  "language": "言語",
+  "signOut": "サインアウト",
+  "trending": "トレンド",
+  "newReleases": "新作",
+  "action": "アクション",
+  "romance": "ロマンス",
+  "changeLanguage": "言語を変更",
+  "simulcast": "今期のアニメ",
+  "upcoming": "近日公開",
+  "topRated": "トップレート",
+  "myListButton": "マイリスト",
+  "playButton": "再生",
+  "infoButton": "詳細"
+}
